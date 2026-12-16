@@ -1,0 +1,6 @@
+faker
+pandas
+reportlab
+pdfplumber
+psycopg2-binary
+python-dotenv
